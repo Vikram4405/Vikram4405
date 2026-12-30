@@ -1,12 +1,20 @@
-# Hey, I'm Vikramadhitya M 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00C389&height=170&section=header&text=Hey,%20I'm%20Vikramadhitya%20M&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20things%20at%20the%20gaps%20between%20technologies&descAlignY=60&descSize=16" width="100%" alt="Header" />
+</p>
 
-Final-year ECE student in Bengaluru who likes making small hardware do smart things.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=15&duration=3200&pause=1400&color=00C389&center=true&vCenter=true&width=760&lines=%22If+you+no+longer+go+for+a+gap+that+exists...%22+%E2%80%94+Ayrton+Senna;%22Once+something+is+a+passion%2C+the+motivation+is+there.%22+%E2%80%94+Michael+Schumacher;%22Still+we+rise.%22+%E2%80%94+Lewis+Hamilton" alt="F1 Philosophy" />
+</p>
 
-Most days you'll find me tinkering with **Arduino**, **MATLAB**, and **Wearables**—whether that's turning an Arduino UNO Q into a hand-gesture Spotify controller or a steering-wheel arcade racer, strapping sensors onto a bus, simulating EV battery faults in Simulink, or getting fall detection running locally on a smartwatch.
+Final-year ECE student in Bengaluru who likes building peculiar, useful things—usually right where two technologies don't quite talk to each other yet, or sparked by something from personal experience.
 
-Along the way, I was lucky to become the **first Edge Impulse Campus Ambassador from India and Asia (2026)** and I'm continuing into 2027 as a **Qualcomm Ambassador**—mostly spending my time building demos, running hands-on workshops, and helping other students get started with Edge AI.
+Most of what I build lives somewhere around **Arduino**, **MATLAB**, and **Wearables**. I usually have way too many ideas at once, get genuinely hyped about exploring new tech, and love talking to people and learning from their stories. Honestly? I can be a little lazy and I'm almost always running on low sleep—but the second a project turns into an obsession, nothing stops it from getting built.
 
-Right now I'm exploring **Mojo** on edge hardware, writing about what I build on Hackster and the Edge Impulse Blog, and open to **2027 internships** where I can build cool hardware/AI stuff with a great team.
+Along the way, I became the **first Edge Impulse Campus Ambassador from India and Asia (2026)** and I'm continuing into 2027 as a **Qualcomm Ambassador**—mostly spending my time building projects, running hands-on workshops, and helping other students get into Edge AI.
+
+I live by a bit of F1 philosophy applied to tech: go for the gaps that exist, let passion do the heavy lifting, and when things fall apart—keep your head high and **still we rise**.
+
+Always happy to chat about hardware, ideas, or **2027 internships**.
 
 ---
 
