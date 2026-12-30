@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00C389&height=170&section=header&text=Hey,%20I'm%20Vikramadhitya%20M&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20things%20at%20the%20gaps%20between%20technologies&descAlignY=60&descSize=16" width="100%" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B192C,50:1E3E62,100:2563EB&height=170&section=header&text=Hey,%20I'm%20Vikramadhitya%20M&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20things%20at%20the%20gaps%20between%20technologies&descAlignY=60&descSize=16" width="100%" alt="Header" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=15&duration=3200&pause=1400&color=00C389&center=true&vCenter=true&width=760&lines=%22If+you+no+longer+go+for+a+gap+that+exists...%22+%E2%80%94+Ayrton+Senna;%22Once+something+is+a+passion%2C+the+motivation+is+there.%22+%E2%80%94+Michael+Schumacher;%22Still+we+rise.%22+%E2%80%94+Lewis+Hamilton" alt="F1 Philosophy" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=15&duration=3200&pause=1400&color=38BDF8&center=true&vCenter=true&width=760&lines=%22If+you+no+longer+go+for+a+gap+that+exists...%22+%E2%80%94+Ayrton+Senna;%22Once+something+is+a+passion%2C+the+motivation+is+there.%22+%E2%80%94+Michael+Schumacher;%22Still+we+rise.%22+%E2%80%94+Lewis+Hamilton" alt="F1 Philosophy" />
 </p>
 
 Final-year ECE student in Bengaluru who likes building peculiar, useful things—usually right where two technologies don't quite talk to each other yet, or sparked by something from personal experience.
 
-Most of what I build lives somewhere around **Arduino**, **MATLAB**, and **Wearables**. Why run AI models at the edge? Because intelligence shouldn't have to wait on a cloud round-trip, break when the internet drops, or ship your private sensor data off-device—and people don't always realize that saving even **0.1 W a day** over years adds up to something huge. That's what made me fall in love with **Edge AI** and **Edge Impulse**: running real models locally under tight power, memory, and hardware constraints, and figuring out creative ways to work around them.
+Most of what I build lives around **hardware in general**—mostly **Arduino** and **Wearables**, along with **MATLAB**. Why run AI models at the edge? Because intelligence shouldn't have to wait on a cloud round-trip, break when the internet drops, or ship your private sensor data off-device—and people don't always realize that saving even **0.1 W a day** over years adds up to something huge. That's what made me fall in love with **Edge AI** and **Edge Impulse**: running real models locally under tight power, memory, and hardware constraints, and figuring out creative ways to work around them.
 
 I usually have way too many ideas at once, get genuinely hyped about exploring new tech, and love talking to people and learning from their stories. Honestly? I can be a little lazy and I'm almost always running on low sleep—but the second a project turns into an obsession, nothing stops it from getting built.
 
