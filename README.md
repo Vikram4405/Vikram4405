@@ -12,7 +12,7 @@ Most of what I build lives somewhere around **Arduino**, **MATLAB**, and **Weara
 
 I usually have way too many ideas at once, get genuinely hyped about exploring new tech, and love talking to people and learning from their stories. Honestly? I can be a little lazy and I'm almost always running on low sleep—but the second a project turns into an obsession, nothing stops it from getting built.
 
-Along the way, I became the **first Edge Impulse Campus Ambassador from India and Asia (2026)** and I'm continuing into 2027 as a **Qualcomm Ambassador**—mostly spending my time building projects, running hands-on workshops, and helping other students get into Edge AI.
+Along the way, I became the **first Edge Impulse Campus Ambassador from India and Asia (2026)** and I'm continuing into 2027 as a **Qualcomm Ambassador**—mostly spending my time building projects, running hands-on workshops, and helping students, professionals, and anyone curious about tech get into Edge AI.
 
 I live by a bit of F1 philosophy applied to tech: go for the gaps that exist, let passion do the heavy lifting, and when things fall apart—keep your head high and **still we rise**.
 
