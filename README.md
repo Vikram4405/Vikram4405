@@ -8,7 +8,9 @@
 
 Final-year ECE student in Bengaluru who likes building peculiar, useful things—usually right where two technologies don't quite talk to each other yet, or sparked by something from personal experience.
 
-Most of what I build lives somewhere around **Arduino**, **MATLAB**, and **Wearables**. I usually have way too many ideas at once, get genuinely hyped about exploring new tech, and love talking to people and learning from their stories. Honestly? I can be a little lazy and I'm almost always running on low sleep—but the second a project turns into an obsession, nothing stops it from getting built.
+Most of what I build lives somewhere around **Arduino**, **MATLAB**, and **Wearables**. Why the edge? People don't always realize that saving even **0.1 W a day** over years adds up to something huge. That's what made me fall in love with **Edge AI** and **Edge Impulse**—living with real power, memory, and hardware constraints, and figuring out creative ways to work around them.
+
+I usually have way too many ideas at once, get genuinely hyped about exploring new tech, and love talking to people and learning from their stories. Honestly? I can be a little lazy and I'm almost always running on low sleep—but the second a project turns into an obsession, nothing stops it from getting built.
 
 Along the way, I became the **first Edge Impulse Campus Ambassador from India and Asia (2026)** and I'm continuing into 2027 as a **Qualcomm Ambassador**—mostly spending my time building projects, running hands-on workshops, and helping other students get into Edge AI.
 
@@ -21,9 +23,9 @@ Always happy to chat about hardware, ideas, or **2027 internships**.
 ### Find me around the internet
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/vikram-adhitya-85abb525a" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-  <a href="https://www.instagram.com/vikramadhitya20/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
-  <a href="https://www.hackster.io/vikramadhitya4405" target="_blank"><img align="center" src="https://img.shields.io/badge/Hackster.io-1BACF7?style=flat-square&logo=hackster&logoColor=white" alt="Hackster.io" height="26" /></a>
-  <a href="https://www.edgeimpulse.com/blog/author/vikramadhitya/" target="_blank"><img align="center" src="https://img.shields.io/badge/Edge%20Impulse%20Blog-00C389?style=flat-square&logoColor=white" alt="Edge Impulse Blog" height="26" /></a>
-  <a href="mailto:vikramadhitya4405@gmail.com"><img align="center" src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" height="26" /></a>
+  <a href="https://www.linkedin.com/in/vikram-adhitya-85abb525a" target="_blank" title="LinkedIn"><img src="https://img.icons8.com/fluency/48/linkedin.png" alt="LinkedIn" height="36" width="36" /></a>&nbsp;&nbsp;
+  <a href="https://www.edgeimpulse.com/blog/author/vikramadhitya/" target="_blank" title="Edge Impulse Blog"><img src="https://cdn.simpleicons.org/edgeimpulse/00C389" alt="Edge Impulse Blog" height="34" width="34" /></a>&nbsp;&nbsp;
+  <a href="https://www.hackster.io/vikramadhitya4405" target="_blank" title="Hackster.io"><img src="https://cdn.simpleicons.org/hackster/1BACF7" alt="Hackster.io" height="34" width="34" /></a>&nbsp;&nbsp;
+  <a href="https://www.instagram.com/vikramadhitya20/" target="_blank" title="Instagram"><img src="https://img.icons8.com/fluency/48/instagram-new.png" alt="Instagram" height="36" width="36" /></a>&nbsp;&nbsp;
+  <a href="mailto:vikramadhitya4405@gmail.com" title="Email"><img src="https://img.icons8.com/fluency/48/gmail-new.png" alt="Email" height="36" width="36" /></a>
 </p>
