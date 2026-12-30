@@ -8,7 +8,7 @@
 
 Final-year ECE student in Bengaluru who likes building peculiar, useful things—usually right where two technologies don't quite talk to each other yet, or sparked by something from personal experience.
 
-Most of what I build lives somewhere around **Arduino**, **MATLAB**, and **Wearables**. Why the edge? People don't always realize that saving even **0.1 W a day** over years adds up to something huge. That's what made me fall in love with **Edge AI** and **Edge Impulse**—living with real power, memory, and hardware constraints, and figuring out creative ways to work around them.
+Most of what I build lives somewhere around **Arduino**, **MATLAB**, and **Wearables**. Why run AI models at the edge? Because intelligence shouldn't have to wait on a cloud round-trip, break when the internet drops, or ship your private sensor data off-device—and people don't always realize that saving even **0.1 W a day** over years adds up to something huge. That's what made me fall in love with **Edge AI** and **Edge Impulse**: running real models locally under tight power, memory, and hardware constraints, and figuring out creative ways to work around them.
 
 I usually have way too many ideas at once, get genuinely hyped about exploring new tech, and love talking to people and learning from their stories. Honestly? I can be a little lazy and I'm almost always running on low sleep—but the second a project turns into an obsession, nothing stops it from getting built.
 
